@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+genev/
+
+# Environment variables
+.env
+
+# FAISS index
+faiss_index/
+
+# Large data
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Evaluation outputs
+*.csv
+
+# Neo4j
+*.db
+*.log
+
+# VS Code
+.vscode/
